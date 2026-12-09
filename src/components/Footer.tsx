@@ -1,4 +1,4 @@
-import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 import { PROFILE } from '../data/profile';
 import './Footer.css';
 
@@ -43,10 +43,6 @@ export function Footer() {
             aria-label="LinkedIn profile"
           >
             <Linkedin size={16} aria-hidden="true" />
-          </a>
-          <a href="#hero" className="footer-top-link">
-            <ArrowUp size={15} aria-hidden="true" />
-            <span>Back to top</span>
           </a>
         </div>
       </div>

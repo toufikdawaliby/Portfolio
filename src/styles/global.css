@@ -6,7 +6,6 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--nav-height) + 20px);
   background-color: var(--bg-primary);
   color: var(--text-primary);
   font-family: var(--font-sans);
@@ -18,9 +17,6 @@ body {
   margin: 0;
   min-height: 100vh;
   background-color: var(--bg-primary);
-  background-image:
-    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(45, 212, 191, 0.07), transparent 65%),
-    radial-gradient(ellipse 60% 45% at 88% 12%, rgba(56, 189, 248, 0.04), transparent 60%);
   color: var(--text-primary);
   line-height: 1.65;
   overflow-x: hidden;
@@ -43,7 +39,7 @@ textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--text-primary);
   outline-offset: 3px;
 }
 
@@ -52,8 +48,8 @@ textarea {
   left: -9999px;
   top: 0;
   z-index: 200;
-  background: var(--accent);
-  color: #041311;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
   font-weight: 700;
   padding: 10px 18px;
   border-radius: var(--radius-sm);
@@ -73,38 +69,18 @@ textarea {
 }
 
 .section {
-  padding: 88px 0;
+  padding: 72px 0;
   position: relative;
 }
 
 .section-header {
   max-width: 680px;
-  margin-bottom: 44px;
-}
-
-.section-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 12px;
-}
-
-.section-kicker::before {
-  content: '';
-  width: 18px;
-  height: 1px;
-  background: var(--accent);
+  margin-bottom: 36px;
 }
 
 .section-title {
-  margin: 0 0 14px;
-  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  margin: 0 0 10px;
+  font-size: clamp(1.65rem, 2.8vw, 2.1rem);
   font-weight: 700;
   letter-spacing: -0.025em;
   line-height: 1.2;
@@ -114,7 +90,7 @@ textarea {
 .section-subtitle {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 1.02rem;
+  font-size: 0.98rem;
   line-height: 1.7;
 }
 
@@ -126,7 +102,7 @@ textarea {
   gap: 8px;
   padding: 11px 20px;
   border-radius: var(--radius-sm);
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   font-weight: 600;
   line-height: 1.2;
   border: 1px solid transparent;
@@ -144,14 +120,14 @@ textarea {
 }
 
 .btn-primary {
-  background-color: var(--accent);
-  color: #041311;
-  border-color: var(--accent);
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
+  border-color: var(--btn-primary-bg);
 }
 
 .btn-primary:hover {
-  background-color: #5eead4;
-  border-color: #5eead4;
+  background-color: var(--btn-primary-bg-hover);
+  border-color: var(--btn-primary-bg-hover);
   transform: translateY(-1px);
 }
 
@@ -163,7 +139,7 @@ textarea {
 
 .btn-secondary:hover {
   background-color: var(--bg-surface-hover);
-  border-color: var(--accent-border);
+  border-color: rgba(255, 255, 255, 0.28);
   transform: translateY(-1px);
 }
 
@@ -176,21 +152,21 @@ textarea {
 .btn-ghost:hover {
   color: var(--text-primary);
   border-color: var(--border-strong);
-  background-color: rgba(255, 255, 255, 0.03);
+  background-color: rgba(255, 255, 255, 0.04);
 }
 
 .btn-sm {
-  padding: 8px 14px;
+  padding: 9px 15px;
   font-size: 0.85rem;
 }
 
 /* Subtle intersection reveal */
 .reveal {
   opacity: 0;
-  transform: translateY(16px);
+  transform: translateY(12px);
   transition:
-    opacity 550ms var(--ease-out),
-    transform 550ms var(--ease-out);
+    opacity 450ms var(--ease-out),
+    transform 450ms var(--ease-out);
 }
 
 .reveal.is-visible {
@@ -220,7 +196,7 @@ textarea {
 
 @media (max-width: 768px) {
   .section {
-    padding: 64px 0;
+    padding: 56px 0;
   }
 
   .container {

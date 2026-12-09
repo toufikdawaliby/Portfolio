@@ -1,4 +1,3 @@
-import { Briefcase, GraduationCap } from 'lucide-react';
 import { PROFILE } from '../data/profile';
 import { Reveal } from './Reveal';
 import './Experience.css';
@@ -9,12 +8,7 @@ export function Experience() {
       <div className="container">
         <Reveal>
           <div className="section-header">
-            <span className="section-kicker">Experience &amp; Education</span>
-            <h2 className="section-title">Technical Training &amp; Academic Background</h2>
-            <p className="section-subtitle">
-              Formal computer science education paired with intensive hands-on AI engineering and
-              agentic automation training.
-            </p>
+            <h2 className="section-title">Experience &amp; Education</h2>
           </div>
         </Reveal>
 
@@ -22,9 +16,6 @@ export function Experience() {
           <Reveal delayMs={60}>
             <div className="timeline-column">
               <div className="timeline-col-head">
-                <span className="timeline-col-icon" aria-hidden="true">
-                  <Briefcase size={18} />
-                </span>
                 <h3>Experience &amp; AI Training</h3>
               </div>
 
@@ -52,9 +43,6 @@ export function Experience() {
           <Reveal delayMs={120}>
             <div className="timeline-column">
               <div className="timeline-col-head">
-                <span className="timeline-col-icon" aria-hidden="true">
-                  <GraduationCap size={18} />
-                </span>
                 <h3>Education</h3>
               </div>
 

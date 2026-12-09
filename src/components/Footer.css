@@ -54,27 +54,6 @@
 }
 
 .footer-icon-link:hover {
-  color: var(--accent);
-  border-color: var(--accent-border);
-}
-
-.footer-top-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 12px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
-  color: var(--text-secondary);
-  font-size: 0.82rem;
-  font-weight: 500;
-  transition:
-    color var(--duration-fast) var(--ease-out),
-    border-color var(--duration-fast) var(--ease-out);
-}
-
-.footer-top-link:hover {
   color: var(--text-primary);
   border-color: var(--border-strong);
 }

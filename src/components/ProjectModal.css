@@ -2,8 +2,8 @@
   position: fixed;
   inset: 0;
   z-index: 150;
-  background: rgba(4, 6, 10, 0.82);
-  backdrop-filter: blur(8px);
+  background: rgba(4, 5, 7, 0.84);
+  backdrop-filter: blur(6px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -12,7 +12,7 @@
 
 .modal-panel {
   width: 100%;
-  max-width: 980px;
+  max-width: 960px;
   max-height: calc(100vh - 40px);
   background: var(--bg-elevated);
   border: 1px solid var(--border-strong);
@@ -36,7 +36,7 @@
   display: inline-block;
   font-family: var(--font-mono);
   font-size: 0.74rem;
-  color: var(--accent);
+  color: var(--text-muted);
   text-transform: uppercase;
   letter-spacing: 0.06em;
   margin-bottom: 4px;
@@ -89,7 +89,7 @@
   position: relative;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
-  background: #06080d;
+  background: #060709;
   overflow: hidden;
   aspect-ratio: 16 / 9;
   display: flex;
@@ -110,7 +110,7 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: rgba(9, 11, 16, 0.82);
+  background: rgba(11, 12, 14, 0.85);
   border: 1px solid var(--border-strong);
   color: var(--text-primary);
   display: grid;
@@ -123,7 +123,7 @@
 
 .gallery-nav:hover {
   background: var(--bg-surface);
-  border-color: var(--accent);
+  border-color: var(--text-primary);
 }
 
 .gallery-prev {
@@ -165,13 +165,13 @@
   width: 96px;
   height: 58px;
   padding: 0;
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   overflow: hidden;
   border: 2px solid transparent;
   background: var(--bg-primary);
   cursor: pointer;
   flex-shrink: 0;
-  opacity: 0.6;
+  opacity: 0.55;
   transition:
     opacity var(--duration-fast) var(--ease-out),
     border-color var(--duration-fast) var(--ease-out);
@@ -183,7 +183,7 @@
 
 .gallery-thumb.is-active {
   opacity: 1;
-  border-color: var(--accent);
+  border-color: var(--text-primary);
 }
 
 .gallery-thumb img {
@@ -232,7 +232,7 @@
 }
 
 .modal-features svg {
-  color: var(--accent);
+  color: var(--text-muted);
   flex-shrink: 0;
   margin-top: 3px;
 }
@@ -260,18 +260,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-}
-
-.modal-link-note {
-  margin: 12px 0 0;
-  font-size: 0.78rem;
-  color: var(--text-muted);
-  line-height: 1.5;
-}
-
-.modal-link-note code {
-  font-family: var(--font-mono);
-  color: var(--text-secondary);
 }
 
 .modal-footer {

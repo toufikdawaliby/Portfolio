@@ -9,7 +9,6 @@ import {
   Github,
   X,
 } from 'lucide-react';
-import { PROFILE } from '../data/profile';
 import type { ProjectItem } from '../data/projects';
 import './ProjectModal.css';
 
@@ -60,8 +59,7 @@ export function ProjectModal({
   }, [onClose, project.screenshots.length]);
 
   const activeShot = project.screenshots[activeImageIndex] ?? project.screenshots[0];
-  const repoHref = project.githubUrl || PROFILE.github;
-  const repoLabel = project.githubUrl ? 'View Repository' : 'GitHub Profile';
+  const hasExternalLinks = Boolean(project.githubUrl || project.liveUrl);
 
   return (
     <div
@@ -96,7 +94,6 @@ export function ProjectModal({
         </header>
 
         <div className="modal-scroll">
-          {/* Interactive screenshot gallery */}
           <div className="gallery-block">
             <div className="gallery-stage">
               <img src={activeShot.src} alt={activeShot.alt} className="gallery-main-img" />
@@ -184,39 +181,37 @@ export function ProjectModal({
                 </div>
               </div>
 
-              <div className="modal-meta-card">
-                <h3>Links</h3>
-                <div className="modal-links">
-                  <a
-                    href={repoHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn btn-secondary btn-sm"
-                  >
-                    <Github size={15} aria-hidden="true" />
-                    <span>{repoLabel}</span>
-                    <ArrowUpRight size={14} aria-hidden="true" />
-                  </a>
+              {hasExternalLinks && (
+                <div className="modal-meta-card">
+                  <h3>Links</h3>
+                  <div className="modal-links">
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-secondary btn-sm"
+                      >
+                        <Github size={15} aria-hidden="true" />
+                        <span>View Repository</span>
+                        <ArrowUpRight size={14} aria-hidden="true" />
+                      </a>
+                    )}
 
-                  {project.liveUrl && (
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn btn-primary btn-sm"
-                    >
-                      <span>Open Live Demo</span>
-                      <ArrowUpRight size={14} aria-hidden="true" />
-                    </a>
-                  )}
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-primary btn-sm"
+                      >
+                        <span>Open Live Demo</span>
+                        <ArrowUpRight size={14} aria-hidden="true" />
+                      </a>
+                    )}
+                  </div>
                 </div>
-                {!project.githubUrl && (
-                  <p className="modal-link-note">
-                    Repository link points to Toufik’s GitHub profile; direct repo links can be
-                    attached per project in <code>src/data/projects.ts</code>.
-                  </p>
-                )}
-              </div>
+              )}
             </aside>
           </div>
         </div>

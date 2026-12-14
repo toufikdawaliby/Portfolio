@@ -29,7 +29,7 @@ export const PROFILE = {
   githubHandle: 'toufikdawaliby',
   cvUrl: '/Toufik-Dawaliby-CV.pdf',
   cvFileName: 'Toufik-Dawaliby-CV.pdf',
-  avatarUrl: '/assets/profile.webp',
+  avatarUrl: '/assets/profile.webp?v=2',
   heroIntro:
     'Computer Science graduate student at Lebanese University building privacy-aware AI tools, automated pipelines, and full-stack web applications. Focused on turning large language models and automation workflows into reliable software.',
   shortIntro:

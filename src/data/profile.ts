@@ -31,11 +31,11 @@ export const PROFILE = {
   cvFileName: 'Toufik-Dawaliby-CV.pdf',
   avatarUrl: '/assets/profile.webp?v=2',
   heroIntro:
-    'Computer Science graduate student at Lebanese University building privacy-aware AI tools, automated pipelines, and full-stack web applications. Focused on turning large language models and automation workflows into reliable software.',
+    'Computer Science graduate at Lebanese University building privacy-aware AI tools, automated pipelines, and full-stack web applications. Focused on turning large language models and automation workflows into reliable software.',
   shortIntro:
     'Finished Masters 1 in Computer Science at Lebanese University seeking opportunities to apply and expand expertise in AI engineering, automation systems and intelligent software development.',
   aboutParagraphs: [
-    'I completed my Masters 1 in Computer Science at Lebanese University after earning my Bachelor’s degree in Computer Science there. My focus sits at the intersection of applied AI engineering, workflow automation, and full-stack software development.',
+    'I completed my Masters 1 in Computer Science at Lebanese University. My focus sits at the intersection of applied AI engineering, workflow automation, and full-stack software development.',
     'I am looking for engineering roles where I can contribute across Python backends, React interfaces, and practical AI & automation systems while continuing to grow with experienced teams.',
   ],
   languages: [
@@ -59,6 +59,14 @@ export const PROFILE = {
     },
   ] as SkillGroup[],
   experience: [
+    {
+      role: 'Agentic AI',
+      organization: 'MDSF',
+      period: 'December 2026',
+      bullets: [
+        'Engineered a robust agentic AI architecture with iterative looping, safety guardrails, cost control, fault tolerance, context engineering and observability.',
+      ],
+    },
     {
       role: 'AI Course',
       organization: 'DOT',

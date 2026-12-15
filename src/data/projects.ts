@@ -46,27 +46,27 @@ export const PROJECTS: ProjectItem[] = [
     coverImage: '/assets/projects/data-analyst/analyst-4.webp',
     screenshots: [
       {
-        src: '/assets/projects/data-analyst/analyst-4.webp',
+        src: '/assets/projects/data-analyst/analyst-1.webp',
         alt: 'Data Analyst AI generating a Plotly pie chart from a natural language prompt',
         caption: 'Conversational visualization generating an interactive Plotly pie chart',
       },
       {
-        src: '/assets/projects/data-analyst/analyst-3.webp',
+        src: '/assets/projects/data-analyst/analyst-2.webp',
         alt: 'Natural language question translated to DuckDB SQL and tabular results',
         caption: 'Natural-language query translated into local DuckDB SQL with live execution log',
       },
       {
-        src: '/assets/projects/data-analyst/analyst-2.webp',
+        src: '/assets/projects/data-analyst/analyst-3.webp',
         alt: 'Workbook schema and column statistics sidebar',
         caption: 'Sheet and column metadata inspector (types, missing values, unique counts)',
       },
       {
-        src: '/assets/projects/data-analyst/analyst-5.webp',
+        src: '/assets/projects/data-analyst/analyst-4.webp',
         alt: 'Follow-up dataset query showing distinct year results and SQL trace',
         caption: 'Transparent SQL trace and query insights without exposing raw data rows',
       },
       {
-        src: '/assets/projects/data-analyst/analyst-1.webp',
+        src: '/assets/projects/data-analyst/analyst-5.webp',
         alt: 'Data Analyst AI empty upload workspace with suggested questions',
         caption: 'Drag-and-drop Excel/CSV upload workspace and suggested prompts',
       },
@@ -86,15 +86,15 @@ export const PROJECTS: ProjectItem[] = [
       'Filter aggregated listings by source platform, keywords, location, and date window',
       'Direct one-click links from every card straight to the original job posting',
     ],
-    coverImage: '/assets/projects/job-hunter/jobhunt-2.webp',
+    coverImage: '/assets/projects/job-hunter/jobhunt-1.webp',
     screenshots: [
       {
-        src: '/assets/projects/job-hunter/jobhunt-2.webp',
+        src: '/assets/projects/job-hunter/jobhunt-1.webp',
         alt: 'Job Hunter filtered results from LinkedIn across Lebanon',
         caption: 'Source-filtered results with direct links to original postings',
       },
       {
-        src: '/assets/projects/job-hunter/jobhunt-1.webp',
+        src: '/assets/projects/job-hunter/jobhunt-2.webp',
         alt: 'Job Hunter search header with keyword, location, and time window controls',
         caption: 'Unified search across LinkedIn, Bayt, Hire Lebanese, Telegram, and BDD',
       },
@@ -169,10 +169,10 @@ export const PROJECTS: ProjectItem[] = [
       'Checksum total validation to ensure extracted items match the receipt total',
       'Interactive per-person item selection with automatic locking of claimed items and instant per-person totals',
     ],
-    coverImage: '/assets/projects/billsplit/billsplit-4.webp',
+    coverImage: '/assets/projects/billsplit/billsplit-1.webp',
     screenshots: [
       {
-        src: '/assets/projects/billsplit/billsplit-4.webp',
+        src: '/assets/projects/billsplit/billsplit-1.webp',
         alt: 'Bill Split AI participant selection screen showing running total',
         caption: 'Turn-based item selection showing live personal subtotal',
       },
@@ -187,17 +187,17 @@ export const PROJECTS: ProjectItem[] = [
         caption: 'Checksum verification confirming extracted items match the receipt total',
       },
       {
-        src: '/assets/projects/billsplit/billsplit-5.webp',
+        src: '/assets/projects/billsplit/billsplit-4.webp',
         alt: 'Second participant screen with already claimed items marked',
         caption: 'Claimed items disabled for subsequent participants to prevent double billing',
       },
       {
-        src: '/assets/projects/billsplit/billsplit-6.webp',
+        src: '/assets/projects/billsplit/billsplit-5.webp',
         alt: 'Final itemized split breakdown per person',
         caption: 'Final per-person itemized breakdown and totals',
       },
       {
-        src: '/assets/projects/billsplit/billsplit-1.webp',
+        src: '/assets/projects/billsplit/billsplit-6.webp',
         alt: 'Group size and participant names setup view',
         caption: 'Group size selector and participant setup',
       },
@@ -226,17 +226,17 @@ export const PROJECTS: ProjectItem[] = [
         caption: 'Landing page showcasing venue overview, navigation, and quick actions',
       },
       {
-        src: '/assets/projects/pnc/pnc-4.webp',
+        src: '/assets/projects/pnc/pnc-2.webp',
         alt: 'PNC AI chatbot resisting a prompt injection attempt while answering pricing questions',
         caption: 'Prompt-injection-resistant AI assistant alongside reservation confirmation',
       },
       {
-        src: '/assets/projects/pnc/pnc-2.webp',
+        src: '/assets/projects/pnc/pnc-3.webp',
         alt: 'Filterable and searchable menu for Paddle Network Caffe',
         caption: 'Searchable, category-filtered menu designed for easy updates',
       },
       {
-        src: '/assets/projects/pnc/pnc-3.webp',
+        src: '/assets/projects/pnc/pnc-4.webp',
         alt: 'Reservation booking form for paddle courts and gaming sessions',
         caption: 'Rate-limited reservation form synced to Google Sheets',
       },

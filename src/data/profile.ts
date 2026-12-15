@@ -36,7 +36,7 @@ export const PROFILE = {
     'Finished Masters 1 in Computer Science at Lebanese University seeking opportunities to apply and expand expertise in AI engineering, automation systems and intelligent software development.',
   aboutParagraphs: [
     'I completed my Masters 1 in Computer Science at Lebanese University. My focus sits at the intersection of applied AI engineering, workflow automation, and full-stack software development.',
-    'I am looking for engineering roles where I can contribute across Python backends, React interfaces, and practical AI & automation systems while continuing to grow with experienced teams.',
+    'I am looking for engineering roles where I can contribute across Python backends and practical AI & automation systems while continuing to grow with experienced teams.',
   ],
   languages: [
     { name: 'English', level: 'Full professional proficiency' },
